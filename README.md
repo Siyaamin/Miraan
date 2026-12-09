@@ -15,11 +15,12 @@ Home · Collection · Care & FAQ · Contact · About, plus a page for each avail
 ## Editing
 Near the bottom of `index.html`, find the `CONFIG` block:
 - `tagline`: the brand tagline
-- `whatsapp`: number with country code, digits only
+- `email`: your contact email (shown once filled in)
+- `checkoutUrl`: your payment link; the cart’s Checkout button uses it once filled in
 - `instagram`: Instagram username (no @)
 - `reviews`: customer reviews (`text`, `name`, `stars`)
-- `products`: each piece (`cat`, `name`, `soon`, photos, `details`)
-  - `soon:true` shows a Coming Soon pop-up; `soon:false` opens the product page
+- `products`: each piece (`cat`, `name`, `soon`, `oos`, photos, `details`)
+  - `soon:true` shows a Coming Soon pop-up (add `oos:true` for Out of Stock + waitlist); `soon:false` opens the product page
   - `details` holds the Materials / Sizing / Details lines
 
 Photos are stored inside the file, so the easiest way to add or change them is to ask Claude to update the file and replace `index.html` with the new version.
