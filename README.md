@@ -16,7 +16,7 @@ Home · Collection · Care & FAQ · Contact · About, plus a page for each avail
 Near the bottom of `index.html`, find the `CONFIG` block:
 - `tagline`: the brand tagline
 - `email`: your contact email (shown once filled in)
-- `checkoutUrl`: your payment link; the cart’s Checkout button uses it once filled in
+- `pay` (on each product): that piece’s Stripe payment link
 - `instagram`: Instagram username (no @)
 - `reviews`: customer reviews (`text`, `name`, `stars`)
 - `products`: each piece (`cat`, `name`, `soon`, `oos`, photos, `details`)
@@ -40,3 +40,6 @@ Photos are stored inside the file, so the easiest way to add or change them is t
 
 ### GoDaddy hosting (cPanel)
 Upload `index.html` into `public_html` using File Manager.
+
+## One checkout for the whole cart
+See `checkout-worker/SETUP.md`.
